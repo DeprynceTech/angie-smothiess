@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Angie Beverages & Salads — Fresh. Healthy. Delicious.</title>
+<meta name="description" content="Premium fresh salads, smoothies, protein shakes, juices and detox shots in Kampala. Order on WhatsApp for same-day delivery.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥗</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="brand"><span class="leaf"></span><span>Angie<br><small>Beverages &amp; Salads</small></span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#menu" class="btn btn-gold btn-sm btn-ripple">Order Now</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" title="Toggle dark mode">🌙</button>
+      <button class="icon-btn" id="cartIconNav" title="View cart"><span class="cart-badge" id="cartBadge" style="display:none">0</span>🛍️</button>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="home">
+  <span class="hero-float" style="top:22%; left:8%; font-size:2.4rem;"></span>
+  <span class="hero-float" style="top:65%; left:14%; font-size:1.8rem; animation-delay:1s;"></span>
+  <span class="hero-float" style="top:30%; right:10%; font-size:2.1rem; animation-delay:2s;"></span>
+  <span class="hero-float" style="top:70%; right:16%; font-size:1.6rem; animation-delay:1.5s;"></span>
+  <div class="container hero-inner">
+    <h1>Fresh. Healthy.<br><em>Delicious.</em></h1>
+    <p>Freshly prepared salads, smoothies, juices and protein shakes made with premium natural ingredients — crafted daily, delivered fast.</p>
+    <div class="hero-cta">
+      <a href="#menu" class="btn btn-gold btn-ripple">View Menu</a>
+      <a href="https://wa.me/256772002928?text=Hi%20Angie!%20I'd%20like%20to%20place%20an%20order." target="_blank" class="btn btn-outline" style="border-color:#fff; color:#fff;">Order Now</a>
+    </div>
+  
+  <div class="hero-scroll"><span>Scroll</span><span class="line"></span></div>
+</header>
+
+<!-- ============ ABOUT ============ -->
+<section class="section-pad" id="about">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <span class="ring"></span>
+      <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&q=80&auto=format&fit=crop" alt="Fresh ingredients prepared at Angie Beverages & Salads" loading="lazy">
+      <div class="about-badge"><b>7+</b><span>Menus Reinvented<br>Daily Fresh Prep</span></div>
+    </div>
+    <div class="about-copy reveal">
+      <div class="eyebrow">About Angie</div>
+      <h2>An organic-inspired lifestyle, served bowl by bowl.</h2>
+      <p>Angie Beverages &amp; Salads was built on one idea: healthy eating should never feel like a compromise. Every salad, smoothie and juice is prepared fresh daily using natural, carefully sourced ingredients — no shortcuts, no preservatives.</p>
+      <p>From a crisp Classic Garden Salad to a nutrient-dense Green Power Shake, every recipe is designed to nourish your body without dulling your taste buds.</p>
+      <ul class="about-points">
+        <li><span class="ic"></span> Fresh ingredients, sourced daily</li>
+        <li><span class="ic"></span> Chef-crafted healthy recipes</li>
+        <li><span class="ic"></span> Prepared fresh, never premade</li>
+        <li><span class="ic"></span> Natural nutrition, real results</li>
+      </ul>
+      <a href="#menu" class="btn btn-primary btn-ripple" style="margin-top:28px;">Explore The Menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="section-pad" id="menu" style="background:var(--cream-2);">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">The Digital Menu</div>
+      <h2>Every dish, freshly presented</h2>
+      <p>Filter by category or search for exactly what you're craving — every item ready to add straight to your bag.</p>
+    </div>
+
+    <div class="menu-controls reveal">
+      <div class="search-wrap">
+        <input type="text" id="menuSearch" placeholder="Search Caesar, Smoothie, Orange…">
+        <span class="ic"></span>
+      </div>
+    </div>
+    <div class="filter-bar reveal" style="margin-bottom:40px;">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="salads"> Salads</button>
+      <button class="chip" data-filter="breakfast"> Breakfast</button>
+      <button class="chip" data-filter="smoothies"> Smoothies</button>
+      <button class="chip" data-filter="shakes"> Protein Shakes</button>
+      <button class="chip" data-filter="juices"> Juices</button>
+      <button class="chip" data-filter="detox"> Detox</button>
+    </div>
+
+    <div id="menuRoot"></div>
+  </div>
+</section>
+
+<!-- ============ DRESSINGS ============ -->
+<section class="section-pad">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Signature Dressings</div>
+      <h2>Finish every bowl your way</h2>
+      <p>Ten house-made dressings, ready to pair with any salad on the menu.</p>
+    </div>
+    <div class="chip-grid" id="dressingsRoot"></div>
+  </div>
+</section>
+
+<!-- ============ ADD-ONS ============ -->
+<section class="section-pad" style="background:var(--cream-2);">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Add-Ons</div>
+      <h2>Make it heartier</h2>
+      <p>Boost any salad or bowl with a protein, cheese, or extra topping.</p>
+    </div>
+    <div class="addon-groups" id="addonsRoot"></div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="section-pad" id="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Gallery</div>
+      <h2>A taste of what's coming</h2>
+      <p>Fresh ingredients, careful preparation, and the finished bowl.</p>
+    </div>
+    <div class="masonry" id="galleryRoot"></div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE ============ -->
+<section class="section-pad" style="background:var(--cream-2);">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Why Choose Angie</div>
+      <h2>Affordable luxury, every single day</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="ic"></div><h5>Fresh Daily</h5><p>Every bowl and blend is prepared same-day, never held over.</p></div>
+      <div class="why-card reveal"><div class="ic"></div><h5>Natural Ingredients</h5><p>No preservatives — just real fruit, vegetables and proteins.</p></div>
+      <div class="why-card reveal"><div class="ic"></div><h5>Healthy Lifestyle</h5><p>Menus designed to fit training days and busy weeks alike.</p></div>
+      <div class="why-card reveal"><div class="ic"></div><h5>Protein Rich Meals</h5><p>Grilled chicken, beef, salmon and halloumi across the menu.</p></div>
+      <div class="why-card reveal"><div class="ic"></div><h5>Fast Delivery</h5><p>Ordered on WhatsApp, on its way across Kampala in minutes.</p></div>
+      <div class="why-card reveal"><div class="ic"></div><h5>Custom Orders</h5><p>Swap dressings, milk bases, or add extras to suit your taste.</p></div>
+      <div class="why-card reveal"><div class="ic"></div><h5>Affordable Luxury</h5><p>Premium quality, priced for everyday enjoyment.</p></div>
+      <div class="why-card reveal"><div class="ic"></div><h5>Excellent Service</h5><p>Friendly, fast, and always ready to get your order right.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section-pad" id="testimonials">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Customer Reviews</div>
+      <h2>Loved across Kampala</h2>
+    </div>
+    <div class="testi-track" id="testiRoot"></div>
+  </div>
+</section>
+
+<!-- ============ ORDER PROCESS ============ -->
+<section class="section-pad" style="background:var(--cream-2);">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">How It Works</div>
+      <h2>From craving to doorstep</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-step reveal"><div class="tl-num">1</div><h5>Choose Meal</h5><p>Browse the digital menu by category or search.</p></div>
+      <div class="tl-step reveal"><div class="tl-num">2</div><h5>Customize</h5><p>Pick a dressing, milk base, or add extras.</p></div>
+      <div class="tl-step reveal"><div class="tl-num">3</div><h5>Checkout</h5><p>Review your bag and confirm on WhatsApp.</p></div>
+      <div class="tl-step reveal"><div class="tl-num">4</div><h5>Delivery</h5><p>Fresh preparation and fast delivery across Kampala.</p></div>
+      <div class="tl-step reveal"><div class="tl-num">5</div><h5>Enjoy</h5><p>Fresh. Healthy. Delicious — right at your door.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section-pad" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">FAQ</div>
+      <h2>Good to know</h2>
+    </div>
+    <div class="faq-list" id="faqRoot"></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section-pad" id="contact" style="background:var(--cream-2);">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Contact</div>
+      <h2>Let's get your order started</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="contact-card" style="margin-bottom:22px;">
+          <div class="contact-row"><span class="ic"></span><div><b>Kampala, Uganda</b><span>Delivering across the city</span></div></div>
+          <div class="contact-row"><span class="ic"></span><div><b>+256 758 990 778</b><span>Calls</span></div></div>
+          <div class="contact-row"><span class="ic"></span><div><b>+256 772 002 928</b><span>WhatsApp orders</span></div></div>
+          <div class="contact-row"><span class="ic"></span><div><b>hello@angiebeverages.co.ug</b><span>Email us</span></div></div>
+          <div class="contact-row"><span class="ic"></span><div><b>Mon – Sun, 8:00 AM – 9:00 PM</b><span>Business hours</span></div></div>
+        </div>
+        <form class="contact-card" id="contactForm">
+          <div class="eyebrow" style="margin-bottom:16px;">Quick Message</div>
+          <div style="display:flex; flex-direction:column; gap:14px;">
+            <input required name="name" placeholder="Your name" style="padding:13px 16px; border-radius:10px; border:1px solid var(--line); background:var(--cream); color:var(--ink);">
+            <input required name="contact" placeholder="Phone or WhatsApp number" style="padding:13px 16px; border-radius:10px; border:1px solid var(--line); background:var(--cream); color:var(--ink);">
+            <textarea required name="message" rows="3" placeholder="Tell us what you'd like to order…" style="padding:13px 16px; border-radius:10px; border:1px solid var(--line); background:var(--cream); color:var(--ink); resize:vertical;"></textarea>
+            <button class="btn btn-primary btn-ripple" type="submit">Send via WhatsApp</button>
+          </div>
+        </form>
+      </div>
+      <div class="map-embed reveal">
+        <iframe src="https://www.google.com/maps?q=Kampala,Uganda&output=embed" loading="lazy" allowfullscreen title="Angie Beverages & Salads location map"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"> Angie</div>
+        <p>Fresh organic smoothies, juices, and salads, rich in protein and fiber for a healthier lifestyle.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"></a>
+          <a href="#" aria-label="Facebook"></a>
+          <a href="https://wa.me/256772002928" aria-label="WhatsApp"></a>
+        </div>
+      </div>
+      <div>
+        <h6>Quick Links</h6>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Menu</h6>
+        <ul>
+          <li><a href="#menu" data-filter-link="salads">Signature Salads</a></li>
+          <li><a href="#menu" data-filter-link="smoothies">Smoothies</a></li>
+          <li><a href="#menu" data-filter-link="juices">Fresh Juices</a></li>
+          <li><a href="#menu" data-filter-link="detox">Detox Shots</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Stay Fresh</h6>
+        <p>Subscribe for new dishes and offers.</p>
+        <form class="newsletter" id="newsletterForm">
+          <input type="email" required placeholder="Email address">
+          <button type="submit">Join</button>
+        </form>
+        <div class="insta-grid">
+          <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=200&q=60&auto=format&fit=crop" alt="" loading="lazy" onerror="this.style.background='var(--olive)'">
+          <img src="https://images.unsplash.com/photo-1553530666-ba11a90bb0ae?w=200&q=60&auto=format&fit=crop" alt="" loading="lazy" onerror="this.style.background='var(--olive)'">
+          <img src="https://images.unsplash.com/photo-1613478223719-2ab802602423?w=200&q=60&auto=format&fit=crop" alt="" loading="lazy" onerror="this.style.background='var(--olive)'">
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Angie Beverages &amp; Salads. All rights reserved.</span>
+      <span>Fresh. Healthy. Delicious. 💚</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ FLOATING ELEMENTS ============ -->
+<div class="fab-stack">
+  <button class="fab fab-top" id="fabTop" aria-label="Scroll to top">↑</button>
+  <button class="fab fab-cart" id="fabCart" aria-label="Open cart">🛍️</button>
+  <a class="fab fab-wa" href="https://wa.me/256772002928?text=Hi%20Angie!%20I'd%20like%20to%20place%20an%20order." target="_blank" aria-label="Order on WhatsApp">💬</a>
+</div>
+
+<!-- ============ OVERLAY / CART / MODAL ============ -->
+<div class="overlay" id="overlay"></div>
+
+<aside class="drawer" id="cartDrawer">
+  <div class="drawer-head">
+    <h3>Your Order</h3>
+    <button class="icon-btn" id="drawerClose" aria-label="Close cart">✕</button>
+  </div>
+  <div class="drawer-body" id="drawerBody"></div>
+  <div class="drawer-foot">
+    <div class="drawer-total"><span>Total</span><span id="drawerTotal">UGX 0</span></div>
+    <button class="btn btn-primary btn-ripple" id="checkoutBtn">Checkout on WhatsApp</button>
+  </div>
+</aside>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="modalContent"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
